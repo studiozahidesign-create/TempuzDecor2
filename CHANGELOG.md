@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.17 — 2026-11-30
+
+- Substituído o banner 04/04 da Home por “Quarto moderno acolhedor à noite”; removido da árvore publicada o arquivo otimizado anterior.
+- Mantidos os slides 01/04, 02/04 e 03/04.
+- Publicado no Worker `tempus-decor-preview`; versão ativa `347aa0a2-2a45-414c-8c8a-fea30e4ea34e`.
+- Registrados o original, os dois banners otimizados, os bundles ativos e o manifesto em `published-snapshot/v1.0.17/`.
+- Solicitante: usuário do projeto Tempus Decor.
 ## v1.0.16 — 2026-11-30
 
 - Corrigida a referência do chunk da Home ao bundle principal para evitar instâncias duplicadas do React e o erro de renderização #321.

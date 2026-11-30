@@ -1,0 +1,221 @@
+{
+  "_SiteFooter-klio3fMm.js": {
+    "file": "assets/SiteFooter-klio3fMm.js",
+    "name": "SiteFooter",
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "_brazil-states-Doe4yuGT.js": {
+    "file": "assets/brazil-states-Doe4yuGT.js",
+    "name": "brazil-states"
+  },
+  "_journalData-nYaUOqQY.js": {
+    "file": "assets/journalData-nYaUOqQY.js",
+    "name": "journalData",
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "_productCatalog-xVw62wBs.js": {
+    "file": "assets/productCatalog-xVw62wBs.js",
+    "name": "productCatalog",
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "src/AboutPage.tsx": {
+    "file": "assets/AboutPage-B7Y-KEO8.js",
+    "name": "AboutPage",
+    "src": "src/AboutPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js"
+    ],
+    "css": [
+      "assets/AboutPage-BiKQ4S2g.css"
+    ]
+  },
+  "src/ArticlePage.tsx": {
+    "file": "assets/ArticlePage-DObsYGbu.js",
+    "name": "ArticlePage",
+    "src": "src/ArticlePage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js",
+      "_journalData-nYaUOqQY.js"
+    ]
+  },
+  "src/BecomeRepresentativePage.tsx": {
+    "file": "assets/BecomeRepresentativePage-DBQW9qLy.js",
+    "name": "BecomeRepresentativePage",
+    "src": "src/BecomeRepresentativePage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_brazil-states-Doe4yuGT.js",
+      "_SiteFooter-klio3fMm.js",
+      "_productCatalog-xVw62wBs.js"
+    ]
+  },
+  "src/BlocksLibraryPage.tsx": {
+    "file": "assets/BlocksLibraryPage-D2E-pEk8.js",
+    "name": "BlocksLibraryPage",
+    "src": "src/BlocksLibraryPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js",
+      "_productCatalog-xVw62wBs.js"
+    ]
+  },
+  "src/CareersPage.tsx": {
+    "file": "assets/CareersPage-Dsudg3Du.js",
+    "name": "CareersPage",
+    "src": "src/CareersPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js"
+    ]
+  },
+  "src/CategoryPage.tsx": {
+    "file": "assets/CategoryPage-BEmPZpNM.js",
+    "name": "CategoryPage",
+    "src": "src/CategoryPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js",
+      "_productCatalog-xVw62wBs.js"
+    ]
+  },
+  "src/ConnectPage.tsx": {
+    "file": "assets/ConnectPage-Bg4SAtDU.js",
+    "name": "ConnectPage",
+    "src": "src/ConnectPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js"
+    ],
+    "css": [
+      "assets/ConnectPage-f4tGlo1D.css"
+    ]
+  },
+  "src/DesignSystemPage.tsx": {
+    "file": "assets/DesignSystemPage-BU9sbeG9.js",
+    "name": "DesignSystemPage",
+    "src": "src/DesignSystemPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "src/HomePage.tsx": {
+    "file": "assets/HomePage-HomeStory017.js",
+    "name": "HomePage",
+    "src": "src/HomePage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js",
+      "_productCatalog-xVw62wBs.js"
+    ]
+  },
+  "src/InformationPage.tsx": {
+    "file": "assets/InformationPage-BOdMUjDm.js",
+    "name": "InformationPage",
+    "src": "src/InformationPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js"
+    ]
+  },
+  "src/JournalPage.tsx": {
+    "file": "assets/JournalPage-Cpzb3-n6.js",
+    "name": "JournalPage",
+    "src": "src/JournalPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js",
+      "_journalData-nYaUOqQY.js"
+    ]
+  },
+  "src/NotFoundPage.tsx": {
+    "file": "assets/NotFoundPage-CNyDODbd.js",
+    "name": "NotFoundPage",
+    "src": "src/NotFoundPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js"
+    ]
+  },
+  "src/PartnersPage.tsx": {
+    "file": "assets/PartnersPage-7allnyCO.js",
+    "name": "PartnersPage",
+    "src": "src/PartnersPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js",
+      "_productCatalog-xVw62wBs.js"
+    ]
+  },
+  "src/ProductPage.tsx": {
+    "file": "assets/ProductPage-DHDgPv5f.js",
+    "name": "ProductPage",
+    "src": "src/ProductPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_SiteFooter-klio3fMm.js",
+      "_productCatalog-xVw62wBs.js"
+    ],
+    "css": [
+      "assets/ProductPage-V_8XlJCw.css"
+    ]
+  },
+  "src/RepresentativesPage.tsx": {
+    "file": "assets/RepresentativesPage-BPMruS0C.js",
+    "name": "RepresentativesPage",
+    "src": "src/RepresentativesPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_brazil-states-Doe4yuGT.js",
+      "_SiteFooter-klio3fMm.js"
+    ]
+  },
+  "src/main.tsx": {
+    "file": "assets/main-HomeStory017.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/HomePage.tsx",
+      "src/CategoryPage.tsx",
+      "src/ProductPage.tsx",
+      "src/InformationPage.tsx",
+      "src/AboutPage.tsx",
+      "src/BlocksLibraryPage.tsx",
+      "src/ConnectPage.tsx",
+      "src/RepresentativesPage.tsx",
+      "src/CareersPage.tsx",
+      "src/JournalPage.tsx",
+      "src/ArticlePage.tsx",
+      "src/PartnersPage.tsx",
+      "src/BecomeRepresentativePage.tsx",
+      "src/DesignSystemPage.tsx",
+      "src/NotFoundPage.tsx"
+    ],
+    "css": [
+      "assets/main-BB5PtU9e.css"
+    ]
+  }
+}
