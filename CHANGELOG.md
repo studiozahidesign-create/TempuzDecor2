@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.12 — 2026-11-30
+
+- Aplicado o banner enviado pelo usuário ao slide “O tempo do corpo”, junto de “Conforto é uma engenharia silenciosa”, na Home.
+- Mantidos os banners do topo, da segunda dobra, do slide anterior e das categorias da quarta seção.
+- Publicado no Worker `tempus-decor-preview`; ID da versão `5074721f-970a-4e2b-b5ba-595b13dd680f`.
+- Registrados o PNG original, o JPG otimizado e o manifesto integral em `published-snapshot/v1.0.12/`.
+- Solicitante: usuário do projeto Tempus Decor.
+
 ## v1.0.11 — 2026-11-30
 
 - Aplicado o banner enviado pelo usuário ao slide “O tempo que fica”, junto de “Feito para atravessar os anos”, na Home.

@@ -10,5 +10,6 @@
 - `v1.0.9/` adiciona a imagem do item Tempus Office.
 - `v1.0.10/` adiciona a imagem do item Complementos.
 - `v1.0.11/` adiciona o banner ao slide “O tempo que fica”.
+- `v1.0.12/` adiciona o banner ao slide “O tempo do corpo”.
 
 Os snapshots preservam versões fiéis dos assets publicados.
