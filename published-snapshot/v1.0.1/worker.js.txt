@@ -1,0 +1,72 @@
+// Prévia da Tempus: serve the static copy of the site, plus one small endpoint that stores the line
+// breaks set with the front-end editor (?editar). Open to read and to save, with no key: only break
+// positions are accepted (words cannot be changed), and each save keeps the previous version under
+// "overrides-anterior", so an unwanted change can be undone.
+const PATH = "/api/tempus/text-overrides";
+const HOME_BANNER_PATH = "/wp-content/themes/tempus-decor/dist/images/home/banner-principal.jpg";
+const HOME_BANNER_URL = "https://raw.githubusercontent.com/studiozahidesign-create/TempuzDecor2/main/published-snapshot/v1.0.1/banner-principal.jpg";
+const json = (body, status = 200) => new Response(typeof body === "string" ? body : JSON.stringify(body), {
+  status,
+  headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
+});
+
+function clean(input) {
+  if (!input || typeof input !== "object" || Array.isArray(input)) return null;
+  const entries = Object.entries(input);
+  if (entries.length > 2000) return null;
+  const out = {};
+  for (const [text, positions] of entries) {
+    if (typeof text !== "string" || !text || text.length > 2000 || !Array.isArray(positions)) continue;
+    const list = [...new Set(positions.map(Number).filter((p) => Number.isInteger(p) && p > 0 && p < 2000))].slice(0, 30);
+    if (list.length) out[text] = list;
+  }
+  return out;
+}
+
+// Site forms on the preview (contato, representante, parceiro, newsletter): there is no WordPress here, so
+// each submission is kept in the preview's storage under "mensagens" (newest first, last 500).
+async function receiveMessage(request, env) {
+  if (request.method !== "POST") return json({ error: "Método não permitido." }, 405);
+  const body = await request.text();
+  if (body.length > 20000) return json({ message: "Mensagem grande demais." }, 413);
+  let data;
+  try { data = JSON.parse(body); } catch { return json({ message: "Dados inválidos." }, 400); }
+  if (data && String(data._hp || "").trim()) return json({ ok: true });
+  const fields = {};
+  for (const [key, value] of Object.entries((data && data.fields) || {}).slice(0, 20)) fields[String(key).slice(0, 40)] = String(value).slice(0, 4000);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email || "")) return json({ message: "Informe um e-mail válido." }, 400);
+  if (data.form !== "newsletter" && !String(fields.name || "").trim()) return json({ message: "Informe seu nome." }, 400);
+  const list = JSON.parse((await env.TEXTS.get("mensagens")) || "[]");
+  list.unshift({ form: String(data.form || "").slice(0, 30), fields, at: new Date().toISOString() });
+  await env.TEXTS.put("mensagens", JSON.stringify(list.slice(0, 500)));
+  return json({ ok: true });
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname === HOME_BANNER_PATH) {
+      const image = await fetch(HOME_BANNER_URL);
+      if (!image.ok) return new Response("Banner indisponível.", { status: 502 });
+      return new Response(image.body, {
+        headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=300", "X-Robots-Tag": "noindex, nofollow" },
+      });
+    }
+    if (url.pathname.replace(/\/$/, "") === "/api/tempus/messages") return receiveMessage(request, env);
+    if (url.pathname.replace(/\/$/, "") !== PATH) return env.ASSETS.fetch(request);
+
+    if (request.method === "GET") return json((await env.TEXTS.get("overrides")) || "{}");
+    if (request.method !== "POST") return json({ error: "Método não permitido." }, 405);
+
+    const body = await request.text();
+    if (body.length > 300000) return json({ error: "Dados grandes demais." }, 413);
+    let data;
+    try { data = clean(JSON.parse(body)); } catch { data = null; }
+    if (!data) return json({ error: "Dados inválidos." }, 400);
+    const previous = await env.TEXTS.get("overrides");
+    if (previous) await env.TEXTS.put("overrides-anterior", previous);
+    await env.TEXTS.put("overrides", JSON.stringify(data));
+    return json({ saved: Object.keys(data).length });
+  },
+};
+
