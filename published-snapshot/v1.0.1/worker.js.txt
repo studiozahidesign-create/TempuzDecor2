@@ -4,7 +4,6 @@
 // "overrides-anterior", so an unwanted change can be undone.
 const PATH = "/api/tempus/text-overrides";
 const HOME_BANNER_PATH = "/wp-content/themes/tempus-decor/dist/images/home/banner-principal.jpg";
-const HOME_BANNER_URL = "https://media.githubusercontent.com/media/studiozahidesign-create/TempuzDecor2/main/published-snapshot/v1.0.1/banner-principal.jpg";
 const json = (body, status = 200) => new Response(typeof body === "string" ? body : JSON.stringify(body), {
   status,
   headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
@@ -45,13 +44,7 @@ async function receiveMessage(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname === HOME_BANNER_PATH) {
-      const image = await fetch(HOME_BANNER_URL);
-      if (!image.ok) return new Response("Banner indisponível.", { status: 502 });
-      return new Response(image.body, {
-        headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=300", "X-Robots-Tag": "noindex, nofollow" },
-      });
-    }
+    if (url.pathname === HOME_BANNER_PATH) return env.ASSETS.fetch(request);
     if (url.pathname.replace(/\/$/, "") === "/api/tempus/messages") return receiveMessage(request, env);
     if (url.pathname.replace(/\/$/, "") !== PATH) return env.ASSETS.fetch(request);
 
@@ -69,5 +62,6 @@ export default {
     return json({ saved: Object.keys(data).length });
   },
 };
+
 
 

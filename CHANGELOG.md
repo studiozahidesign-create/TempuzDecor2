@@ -22,3 +22,10 @@
 - Corrigida a URL do banner no Worker para obter o arquivo real armazenado em Git LFS.
 - A imagem é publicada pelo endpoint de mídia do GitHub; o Worker continua interceptando somente o banner principal da Home.
 - Solicitante: usuário do projeto Tempus Decor.
+
+## v1.0.3 — 2026-11-30
+
+- Publicado o JPEG do novo banner no manifesto de assets do Worker no caminho original da Home.
+- Atualizada a regra `run_worker_first` desse único recurso; o Worker serve a imagem pelo binding `ASSETS` da própria versão.
+- Mantido o manifesto completo dos demais assets existentes do preview.
+- Solicitante: usuário do projeto Tempus Decor.
