@@ -1,12 +1,7 @@
-# Snapshot publicado — Tempus Decor v1.0.0
+# Snapshots publicados — Tempus Decor
 
-Arquivo de referência da versão aprovada no Worker `tempus-decor-preview`.
+- `site.tar.gz` e `MANIFEST.json` na raiz representam a baseline v1.0.0.
+- `v1.0.1/` registra os arquivos originais e otimizados do novo banner.
+- `v1.0.4/` contém o snapshot exato ativo no Worker `tempus-decor-preview`, importado em 30/11/2026, com manifesto SHA-256.
 
-- Worker publicado: versão 49, de 24/11/2026.
-- Arquivo: `site.tar.gz` contém os 2.304 arquivos servidos pelo Worker (221.220.981 bytes descompactados).
-- `MANIFEST.json` registra caminho, tamanho e SHA-256 de cada arquivo do snapshot original.
-- A comparação do `index.html`, bundles JS/CSS principais e banner da Home com a URL publicada resultou em hashes idênticos.
-- O snapshot foi gerado do diretório `deploy-cloudflare/site` e inclui a cópia estática WordPress que serviu a publicação. Ele é uma referência histórica e não substitui o app React/Vite da raiz.
-- Para extrair: `tar -xzf site.tar.gz -C <diretório-de-destino>`.
-
-Esta baseline representa o estado publicado em 24/11/2026. A captura foi arquivada em 30/11/2026. Não representa um novo deploy nem uma tag Cloudflare.
+Snapshots são cópias fiéis dos assets publicados para histórico e recuperação. O código-fonte React/Vite da raiz permanece separado e não foi substituído por arquivos minificados do build.

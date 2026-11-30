@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.4 — 2026-11-30
+
+- Importado para o GitHub o snapshot exato que estava ativo no Worker `tempus-decor-preview`.
+- Incluídos 2.304 arquivos, manifesto SHA-256 e registro do ID da versão ativa em `published-snapshot/v1.0.4/`.
+- Confirmada a correspondência do HTML, manifesto Vite, bundle da Home e banner com a publicação ativa.
+- Solicitante: usuário do projeto Tempus Decor.
+
 ## v1.0.1 — 2026-11-30
 
 - Substituída a imagem principal da Home pelo banner “Refúgio de Couro ao Sol”, fornecido pelo usuário.
