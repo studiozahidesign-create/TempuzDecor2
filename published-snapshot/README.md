@@ -14,5 +14,6 @@
 - `v1.0.13/` substitui o banner do slide “O tempo que fica” por uma nova imagem.
 - `v1.0.14/` adiciona o banner ao slide “O tempo do toque”.
 - `v1.0.15/` adiciona o banner ao slide “O tempo do descanso”.
+- `v1.0.16/` corrige a referência dos bundles e o erro de renderização React.
 
 Os snapshots preservam versões fiéis dos assets publicados.

@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.16 — 2026-11-30
+
+- Corrigida a referência do chunk da Home ao bundle principal para evitar instâncias duplicadas do React e o erro de renderização #321.
+- Mantido o banner do slide 04/04 e os demais banners aprovados.
+- Publicado no Worker `tempus-decor-preview`; versão ativa `09183220-0684-4dcb-8933-1cc6108c56a1`.
+- Registrados os bundles corrigidos, a imagem, o HTML de entrada e o manifesto em `published-snapshot/v1.0.16/`.
+- Solicitante: usuário do projeto Tempus Decor.
+
 ## v1.0.15 — 2026-11-30
 
 - Adicionada a imagem enviada pelo usuário ao slide 04/04 da Home (“O tempo do descanso”).
