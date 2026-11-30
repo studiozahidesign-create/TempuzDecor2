@@ -4,7 +4,7 @@
 // "overrides-anterior", so an unwanted change can be undone.
 const PATH = "/api/tempus/text-overrides";
 const HOME_BANNER_PATH = "/wp-content/themes/tempus-decor/dist/images/home/banner-principal.jpg";
-const HOME_BANNER_URL = "https://raw.githubusercontent.com/studiozahidesign-create/TempuzDecor2/main/published-snapshot/v1.0.1/banner-principal.jpg";
+const HOME_BANNER_URL = "https://media.githubusercontent.com/media/studiozahidesign-create/TempuzDecor2/main/published-snapshot/v1.0.1/banner-principal.jpg";
 const json = (body, status = 200) => new Response(typeof body === "string" ? body : JSON.stringify(body), {
   status,
   headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
@@ -69,4 +69,5 @@ export default {
     return json({ saved: Object.keys(data).length });
   },
 };
+
 

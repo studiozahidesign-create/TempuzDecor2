@@ -16,3 +16,9 @@
 - Mantida a aplicação React/Vite existente na raiz do repositório; o snapshot é referência histórica.
 - Solicitante: usuário do projeto Tempus Decor.
 
+
+## v1.0.2 — 2026-11-30
+
+- Corrigida a URL do banner no Worker para obter o arquivo real armazenado em Git LFS.
+- A imagem é publicada pelo endpoint de mídia do GitHub; o Worker continua interceptando somente o banner principal da Home.
+- Solicitante: usuário do projeto Tempus Decor.
