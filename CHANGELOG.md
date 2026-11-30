@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.14 — 2026-11-30
+
+- Adicionada a imagem enviada pelo usuário ao slide 03/04 da Home (“O tempo do toque”).
+- Mantidos os slides 01/04, 02/04 e os demais banners.
+- Publicado no Worker `tempus-decor-preview`; ID da versão `90c05989-6f16-4386-9c0c-c463e9c33ce4`.
+- Registrados o PNG original, o JPG otimizado, o bundle e o manifesto em `published-snapshot/v1.0.14/`.
+- Solicitante: usuário do projeto Tempus Decor.
 ## v1.0.13 — 2026-11-30
 
 - Substituída a imagem do slide 01/04 da Home (“Feito para atravessar os anos”) pela nova poltrona taupe com otomano.
