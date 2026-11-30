@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.20 — 2026-11-30
+
+- Deixado o título “Formas para permanecer.” em um único trecho e removida a frase “Uma seleção de poltronas para viver, receber e desacelerar.”.
+- Mantidos a grade de produtos e os outros conteúdos da Home.
+- Publicado no Worker `tempus-decor-preview`; versão ativa `1961a83b-a8e6-4f17-8252-ab02663d506a`.
+- Registrados os módulos ativos e o manifesto em `published-snapshot/v1.0.20/`.
+- Solicitante: usuário do projeto Tempus Decor.
 ## v1.0.19 — 2026-11-30
 
 - Corrigida a Home duplicada: a Home, o rodapé e o catálogo agora compartilham um único bundle React; o HTML mantém um único ponto de montagem.

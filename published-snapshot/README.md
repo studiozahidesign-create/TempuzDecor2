@@ -18,5 +18,6 @@
 - `v1.0.17/` substitui o banner 04/04 pela nova imagem noturna e remove o arquivo anterior da árvore publicada.
 - `v1.0.18/` padroniza sombras escuras e textos claros nos quatro slides da Home.
 - `v1.0.19/` corrige a montagem duplicada da Home, compartilhando o bundle React.
+- `v1.0.20/` deixa o título “Formas para permanecer.” em um trecho e remove a frase de apoio.
 
 Os snapshots preservam versões fiéis dos assets publicados.
