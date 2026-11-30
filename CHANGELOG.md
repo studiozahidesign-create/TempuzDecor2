@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.18 — 2026-11-30
+
+- Padronizadas as sombras escuras em degradê e as escritas claras nos quatro slides da sessão da Home.
+- Mantidas as imagens, textos e links dos slides.
+- Publicado no Worker `tempus-decor-preview`; versão ativa `3c51e9d5-af97-4edf-a3c2-50ad4f2f3c37`.
+- Registrados os bundles ativos, o banner 04/04 e o manifesto em `published-snapshot/v1.0.18/`.
+- Solicitante: usuário do projeto Tempus Decor.
 ## v1.0.17 — 2026-11-30
 
 - Substituído o banner 04/04 da Home por “Quarto moderno acolhedor à noite”; removido da árvore publicada o arquivo otimizado anterior.

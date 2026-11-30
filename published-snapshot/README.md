@@ -16,5 +16,6 @@
 - `v1.0.15/` adiciona o banner ao slide “O tempo do descanso”.
 - `v1.0.16/` corrige a referência dos bundles e o erro de renderização React.
 - `v1.0.17/` substitui o banner 04/04 pela nova imagem noturna e remove o arquivo anterior da árvore publicada.
+- `v1.0.18/` padroniza sombras escuras e textos claros nos quatro slides da Home.
 
 Os snapshots preservam versões fiéis dos assets publicados.
