@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.15 — 2026-11-30
+
+- Adicionada a imagem enviada pelo usuário ao slide 04/04 da Home (“O tempo do descanso”).
+- Mantidos os slides 01/04, 02/04, 03/04 e os demais banners.
+- Atualizadas as referências dos bundles com nomes versionados para evitar cache de JavaScript antigo.
+- Publicado no Worker `tempus-decor-preview`; versão ativa `b67134c4-d26c-4774-ba83-b51cde4046b5`.
+- Registrados o PNG original, o JPG otimizado, os bundles e o manifesto em `published-snapshot/v1.0.15/`.
+- Solicitante: usuário do projeto Tempus Decor.
 ## v1.0.14 — 2026-11-30
 
 - Adicionada a imagem enviada pelo usuário ao slide 03/04 da Home (“O tempo do toque”).
