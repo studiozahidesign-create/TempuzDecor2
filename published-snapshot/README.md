@@ -17,5 +17,6 @@
 - `v1.0.16/` corrige a referência dos bundles e o erro de renderização React.
 - `v1.0.17/` substitui o banner 04/04 pela nova imagem noturna e remove o arquivo anterior da árvore publicada.
 - `v1.0.18/` padroniza sombras escuras e textos claros nos quatro slides da Home.
+- `v1.0.19/` corrige a montagem duplicada da Home, compartilhando o bundle React.
 
 Os snapshots preservam versões fiéis dos assets publicados.

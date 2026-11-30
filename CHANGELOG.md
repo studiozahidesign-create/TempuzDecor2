@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.19 — 2026-11-30
+
+- Corrigida a Home duplicada: a Home, o rodapé e o catálogo agora compartilham um único bundle React; o HTML mantém um único ponto de montagem.
+- Preservados o contraste escuro com texto claro e os banners aprovados.
+- Publicado no Worker `tempus-decor-preview`; versão ativa `5840ad5f-7805-4f79-b1a4-96fa48a46664`.
+- Registrados os módulos ativos, o HTML de entrada e o manifesto em `published-snapshot/v1.0.19/`.
+- Solicitante: usuário do projeto Tempus Decor.
 ## v1.0.18 — 2026-11-30
 
 - Padronizadas as sombras escuras em degradê e as escritas claras nos quatro slides da sessão da Home.
