@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.6 — 2026-11-30
+
+- Adicionado o banner enviado pelo usuário à segunda dobra da Home (`editorial-feature-image`).
+- Mantido o banner principal no hero do topo sem alterações.
+- Publicado no Worker `tempus-decor-preview`; ID da versão `a5ac1f01-1099-48ce-a4f6-bfae42d1adc6`.
+- Registrado o PNG original, patch estático e manifesto integral em `published-snapshot/v1.0.6/`.
+- Solicitante: usuário do projeto Tempus Decor.
+
 ## v1.0.5 — 2026-11-30
 
 - Corrigida a referência do banner para a imagem principal do hero no topo da Home (`editorial-hero-image`).

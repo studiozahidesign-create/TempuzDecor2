@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ImgHTMLAttributes } from "react";
 import TempusLogo from "./imports/Group9";
 import SiteFooter from "./SiteFooter";
-import essenceBanner from "./assets/banner-essence.png";
+import essenceBanner from "./assets/banner-segunda-dobra.jpg";
 
 const BANNER_PLACEHOLDER = "/images/banner-placeholder.svg";
 const HOME_HERO_IMAGE = "/images/home/banner-principal.png";
