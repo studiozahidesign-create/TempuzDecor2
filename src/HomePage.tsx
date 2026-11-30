@@ -5,6 +5,7 @@ import essenceBanner from "./assets/banner-segunda-dobra.jpg";
 import camasBanner from "./assets/banner-camas-tab.jpg";
 import poltronasBanner from "./assets/banner-poltronas-tab.jpg";
 import tempusOfficeBanner from "./assets/banner-tempus-office-tab.jpg";
+import complementosBanner from "./assets/banner-complementos-tab.jpg";
 
 const BANNER_PLACEHOLDER = "/images/banner-placeholder.svg";
 const HOME_HERO_IMAGE = "/images/home/banner-principal.png";
@@ -58,7 +59,7 @@ const collectionShowcase = [
   { number: "01", name: "Camas", description: "Presença, proporção e conforto para a noite.", href: "/categorias/reclinaveis", image: camasBanner, alt: "Cama contemporânea em composição clara" },
   { number: "02", name: "Poltronas", description: "Conforto preciso para desacelerar todos os dias.", href: "/categorias/reclinaveis", image: poltronasBanner, alt: "Poltrona reclinável em fundo claro" },
   { number: "03", name: "Tempus Office", description: "Ergonomia e presença para o espaço de trabalho.", href: "/categorias/reclinaveis", image: tempusOfficeBanner, alt: "Poltrona para espaço de trabalho" },
-  { number: "04", name: "Poltronas Complementos", description: "Peças que completam a casa com personalidade.", href: "/categorias/reclinaveis", image: "/images/products/uniform/7041-athenas.png", alt: "Poltrona complementar em fundo claro" },
+  { number: "04", name: "Poltronas Complementos", description: "Peças que completam a casa com personalidade.", href: "/categorias/reclinaveis", image: complementosBanner, alt: "Poltrona complementar em fundo claro" },
 ];
 
 export default function Home() {

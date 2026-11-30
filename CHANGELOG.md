@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.10 — 2026-11-30
+
+- Adicionada a imagem enviada pelo usuário ao último item, Complementos, da quarta seção da Home.
+- Mantidas as imagens de Camas, Poltronas, Tempus Office, do hero do topo e da segunda dobra.
+- Publicado no Worker `tempus-decor-preview`; ID da versão `6c6afbba-d42d-469b-b84a-e2eabb4bd11d`.
+- Registrados o PNG original, patch e manifesto integral em `published-snapshot/v1.0.10/`.
+- Solicitante: usuário do projeto Tempus Decor.
+
 ## v1.0.9 — 2026-11-30
 
 - Adicionada a imagem enviada pelo usuário ao item Tempus Office, abaixo de Poltronas, na quarta seção da Home.
