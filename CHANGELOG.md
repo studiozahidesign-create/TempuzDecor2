@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.11 — 2026-11-30
+
+- Aplicado o banner enviado pelo usuário ao slide “O tempo que fica”, junto de “Feito para atravessar os anos”, na Home.
+- Mantidas as imagens dos demais slides, categorias, hero do topo e segunda dobra.
+- Publicado no Worker `tempus-decor-preview`; ID da versão `74759355-b46b-4bb5-ba16-2b34bc5b124e`.
+- Registrados o PNG original, patch e manifesto integral em `published-snapshot/v1.0.11/`.
+- Solicitante: usuário do projeto Tempus Decor.
+
 ## v1.0.10 — 2026-11-30
 
 - Adicionada a imagem enviada pelo usuário ao último item, Complementos, da quarta seção da Home.

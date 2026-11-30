@@ -8,6 +8,7 @@
 - `v1.0.7/` adiciona a imagem da aba Camas.
 - `v1.0.8/` adiciona a imagem do item Poltronas.
 - `v1.0.9/` adiciona a imagem do item Tempus Office.
-- `v1.0.10/` adiciona a imagem do último item, Complementos.
+- `v1.0.10/` adiciona a imagem do item Complementos.
+- `v1.0.11/` adiciona o banner ao slide “O tempo que fica”.
 
-Os snapshots preservam versões fiéis dos assets publicados. O código-fonte React/Vite registra os assets correspondentes sem substituir o restante pelo build minificado.
+Os snapshots preservam versões fiéis dos assets publicados.
