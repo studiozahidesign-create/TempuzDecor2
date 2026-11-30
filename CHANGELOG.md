@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.5 — 2026-11-30
+
+- Corrigida a referência do banner para a imagem principal do hero no topo da Home (`editorial-hero-image`).
+- Publicada no Worker `tempus-decor-preview`; ID da versão `52f21c40-2a25-4e7f-beda-8c1b1dc0d6ac`.
+- Registrado em `published-snapshot/v1.0.5/` o manifesto integral e o patch do bundle da Home sobre o snapshot v1.0.4.
+- Solicitante: usuário do projeto Tempus Decor.
+
 ## v1.0.4 — 2026-11-30
 
 - Importado para o GitHub o snapshot exato que estava ativo no Worker `tempus-decor-preview`.
