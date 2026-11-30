@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.7 — 2026-11-30
+
+- Adicionada a imagem enviada pelo usuário à aba Camas da quarta seção da Home.
+- Preservados o banner do hero e o banner da segunda dobra.
+- Publicado no Worker `tempus-decor-preview`; ID da versão `54342a53-3c80-4be9-b22f-28aa06fac54e`.
+- Registrados o PNG original, patch de assets e manifesto integral em `published-snapshot/v1.0.7/`.
+- Solicitante: usuário do projeto Tempus Decor.
+
 ## v1.0.6 — 2026-11-30
 
 - Adicionado o banner enviado pelo usuário à segunda dobra da Home (`editorial-feature-image`).
