@@ -118,7 +118,7 @@ export default function Home() {
       </header>
 
       <section className="editorial-hero" id="inicio" aria-label="Tempus Decor">
-        <img className="editorial-hero-image" src={HOME_HERO_IMAGE} alt="Poltrona reclinável Tempus em ambiente com vista para montanhas" />
+        <img className="editorial-hero-image" src={HOME_HERO_IMAGE} alt="Poltrona reclinável de couro caramelo com puff em uma sala iluminada pelo sol" />
         <div className="editorial-hero-shade" />
         <div className="editorial-hero-content">
           <p className="editorial-eyebrow">Tempus Decor / Brasil</p>
