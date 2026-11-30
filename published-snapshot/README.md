@@ -11,5 +11,6 @@
 - `v1.0.10/` adiciona a imagem do item Complementos.
 - `v1.0.11/` adiciona o banner ao slide “O tempo que fica”.
 - `v1.0.12/` adiciona o banner ao slide “O tempo do corpo”.
+- `v1.0.13/` substitui o banner do slide “O tempo que fica” por uma nova imagem.
 
 Os snapshots preservam versões fiéis dos assets publicados.

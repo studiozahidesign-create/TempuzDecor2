@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.13 — 2026-11-30
+
+- Substituída a imagem do slide 01/04 da Home (“Feito para atravessar os anos”) pela nova poltrona taupe com otomano.
+- O banner anterior foi substituído no caminho ativo; mantidos o slide 02/04 e os demais banners.
+- Publicado no Worker `tempus-decor-preview`; ID da versão `a8c32b7f-0ab7-4512-b886-47deecdb5838`.
+- Registrados o PNG original, o JPG otimizado, o bundle e o manifesto em `published-snapshot/v1.0.13/`.
+- Solicitante: usuário do projeto Tempus Decor.
 ## v1.0.12 — 2026-11-30
 
 - Aplicado o banner enviado pelo usuário ao slide “O tempo do corpo”, junto de “Conforto é uma engenharia silenciosa”, na Home.
